@@ -1,0 +1,117 @@
+name: Publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      version-suffix:
+        description: 'Optional preview.N (unused and at least the next preview). Empty selects automatically.'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  version:
+    name: Resolve preview version
+    runs-on: ubuntu-24.04
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Require a NuGet.org API key
+        env:
+          NUGET_API_KEY: ${{ secrets.NUGET_TOKEN }}
+        run: |
+          if [ -z "$NUGET_API_KEY" ]; then
+            echo "::error::Publishing to nuget.org needs the NUGET_TOKEN repository secret."
+            exit 1
+          fi
+      - name: Resolve version
+        id: version
+        env:
+          VERSION_SUFFIX: ${{ inputs.version-suffix }}
+        run: node eng/resolve-preview-version.mjs
+
+  validate:
+    name: Validate and pack
+    needs: version
+    uses: ./.github/workflows/ci.yml
+    with:
+      package-version: ${{ needs.version.outputs.version }}
+
+  publish:
+    name: Publish to NuGet.org
+    needs: [version, validate]
+    runs-on: ubuntu-24.04
+    environment: nuget
+    permissions:
+      contents: read
+    env:
+      PACKAGE_VERSION: ${{ needs.version.outputs.version }}
+    steps:
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Check out
+        uses: actions/checkout@v7
+      - name: Download validated packages
+        uses: actions/download-artifact@v8
+        with:
+          name: pdf-candidate-packages
+          path: artifacts
+      - name: Verify package manifest and hashes
+        shell: pwsh
+        run: |
+          $expected = @(
+            "Broiler.Documents.Pdf.$env:PACKAGE_VERSION.nupkg",
+            "Broiler.Documents.Pdf.$env:PACKAGE_VERSION.snupkg",
+            "Broiler.Documents.Pdf.Fonts.$env:PACKAGE_VERSION.nupkg",
+            "Broiler.Documents.Pdf.Fonts.$env:PACKAGE_VERSION.snupkg",
+            "Broiler.Documents.Pdf.Images.$env:PACKAGE_VERSION.nupkg",
+            "Broiler.Documents.Pdf.Images.$env:PACKAGE_VERSION.snupkg"
+          ) | Sort-Object
+          $actual = @(Get-ChildItem -LiteralPath artifacts -File | Select-Object -ExpandProperty Name | Sort-Object)
+          if (Compare-Object $expected $actual) {
+            throw "Artifact set mismatch. Expected: $($expected -join ', '). Actual: $($actual -join ', ')."
+          }
+          Get-FileHash -Algorithm SHA256 -Path artifacts/* | Format-Table -AutoSize
+      - name: Verify consumer restore from NuGet.org
+        shell: pwsh
+        run: |
+          ./eng/verify-feed.ps1 -Target nuget
+          ./eng/verify-feed.ps1 -Target nuget -Only Broiler.Documents.Pdf
+          ./eng/verify-feed.ps1 -Target nuget -Only Broiler.Documents.Pdf.Fonts
+          ./eng/verify-feed.ps1 -Target nuget -Only Broiler.Documents.Pdf.Images
+      - name: Push to NuGet.org
+        env:
+          NUGET_API_KEY: ${{ secrets.NUGET_TOKEN }}
+        run: >
+          dotnet nuget push 'artifacts/*.nupkg'
+          --source https://api.nuget.org/v3/index.json
+          --api-key "$NUGET_API_KEY"
+      - name: Summary
+        run: |
+          {
+            echo "### Broiler.Documents.Codecs.Pdf $PACKAGE_VERSION"
+            echo
+            echo "Published to NuGet.org."
+            echo
+            echo '```'
+            sha256sum artifacts/*
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,860 @@
+{
+  "sourceRepository": "Broiler-Platform/Broiler.Documents.Codecs",
+  "sourceCommit": "cec66a46181ef54fa6c9e84c465fa9a6f3474ef3",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sourceSha256": "9b086a40862a2ba404021ad8a08bf7fa2720f781a16c9422ed85cda84e9fa456"
+    },
+    {
+      "path": ".github/workflows/nightly-fuzz.yml",
+      "sourceSha256": "b902fd97a06eae046165295f86f1d26cb2eac70826f59bb15e00cd45d5c0736f"
+    },
+    {
+      "path": ".gitignore",
+      "sourceSha256": "e5209bc699a4f27e252338434204f100475dc7a0ab687c31d64f2f31f37260e0"
+    },
+    {
+      "path": "Directory.Build.props",
+      "sourceSha256": "c1474f7ea40705e59655c52ebb5c26bf943ccc0d77cadce88b22bf7ab027b4ce"
+    },
+    {
+      "path": "Directory.Build.targets",
+      "sourceSha256": "a08991a9d0b4ee77d9ca3e41a07495fb8f52e598c426de88d7491ea579fa68e5"
+    },
+    {
+      "path": "LICENSE",
+      "sourceSha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "NuGet.config",
+      "sourceSha256": "2b9811743e0eea906133d29b7fa07da7039e6cda7de45b93aadac25d97492933"
+    },
+    {
+      "path": "docs/adr/0007-pdf-component-scope-and-delivery.md",
+      "sourceSha256": "4a5af30b97f12cd73ae1cbcc9ae7868f42c0593924b28379dc99d77a32f526e5"
+    },
+    {
+      "path": "docs/adr/0008-pdf-codec-requests-results-and-commit.md",
+      "sourceSha256": "56c8ef6592c20a86d84e6dd57a7912070fd920f60374cd8dc83636817a719ecb"
+    },
+    {
+      "path": "docs/adr/0009-pdf-security-resources-and-privacy.md",
+      "sourceSha256": "afab155af0d9abd1550bf94edb6cf4e905cba0e2f4967b651328704469143a06"
+    },
+    {
+      "path": "docs/adr/0010-pdf-pagination-units-fonts-and-platforms.md",
+      "sourceSha256": "f6b7c9d6cee970ac8f0cac851433f3471264b84fdbf913aec2b932f6323345d7"
+    },
+    {
+      "path": "docs/adr/0011-pdf-standards-ip-provenance-and-claims.md",
+      "sourceSha256": "57bf2f6e81220d6798d561c7805e457f1e4f759d7f38f362500506d680103a89"
+    },
+    {
+      "path": "docs/adr/0012-pdf-base-implementation-and-composed-extensions.md",
+      "sourceSha256": "ceb9c5baccc3e27fb318642dc8b8a530980273b4ac199c01c283854c370ef566"
+    },
+    {
+      "path": "docs/adr/0015-pdf-decryption-credentials-permissions-and-threat-model.md",
+      "sourceSha256": "e1c0ad3ec8fc41b8b143f4e317c3efa6dfc8e7200843b70b48c650b76ac72b27"
+    },
+    {
+      "path": "docs/ip/README.md",
+      "sourceSha256": "88bd57a48619681a1216598d2db3ad9935484c1cf3799e8cc2941962f0922fd2"
+    },
+    {
+      "path": "docs/ip/briefs/font-path.md",
+      "sourceSha256": "026b0264d37103729e71f851ac6b0a105e1833f91365d531766453827243be63"
+    },
+    {
+      "path": "docs/ip/briefs/ip-012-font-embedding.md",
+      "sourceSha256": "bb6d50af044c88c09b15bcafa845b3f805cf9249f4667538d1a5bbe2055f94d7"
+    },
+    {
+      "path": "docs/ip/briefs/src-017-normative-tables.md",
+      "sourceSha256": "a1e40e48a35428eab375938561beeb57bd0f03b9b0fde7e1470c521188cfbacd"
+    },
+    {
+      "path": "docs/ip/pdf-approved-sources.md",
+      "sourceSha256": "22562b0ec150da9d3cb01a51028bd275a7a8756848bef8ccf1aa4da174211680"
+    },
+    {
+      "path": "docs/ip/pdf-corpus-manifest.json",
+      "sourceSha256": "0a594d676e189d69f2f01e4675dafa78ea3da8c1b6d1a8f5fd6c2928c925d917"
+    },
+    {
+      "path": "docs/ip/pdf-corpus-manifest.schema.json",
+      "sourceSha256": "03ac73f38647957d2de88c4d4d8fd80b604e8125a28e782d48b9c0540818202c"
+    },
+    {
+      "path": "docs/ip/pdf.md",
+      "sourceSha256": "04e4b45b7c3e9de24be9c23cdd8ae7be98710a3be35fefd07940276bb80ea705"
+    },
+    {
+      "path": "docs/notes/pdf/README.md",
+      "sourceSha256": "122bec938594cc7e6c0d2419cde6501afe964338d954ec2d058ebad3bf716c9e"
+    },
+    {
+      "path": "docs/notes/pdf/construct-inventory.md",
+      "sourceSha256": "bb95e24a5322cef95379b15d476b98cc31191e00e35ef4985523d203e6a57d99"
+    },
+    {
+      "path": "docs/notes/pdf/extension-points.md",
+      "sourceSha256": "7427ca0cf018e0d84480501a2741602128397cb24dd87261d963831134ccc903"
+    },
+    {
+      "path": "docs/notes/pdf/feature-matrix.md",
+      "sourceSha256": "5d0b8b7beafac02aa2b82b19e2ca715e68452aebf8e770b88b352c9e59983b04"
+    },
+    {
+      "path": "eng/Broiler.Packaging.props",
+      "sourceSha256": "908722b8a76908bc81eddfcd59468a6637953caca3ffc01ac459bf2a083d130d"
+    },
+    {
+      "path": "eng/NuGet.nuget-org.config",
+      "sourceSha256": "2b9811743e0eea906133d29b7fa07da7039e6cda7de45b93aadac25d97492933"
+    },
+    {
+      "path": "eng/icon.png",
+      "sourceSha256": "a0d0bebaaba7b2bc86a76ce35f1746fc03587d8fcfbd9107c7c8a64cc4a701c9"
+    },
+    {
+      "path": "eng/pack.ps1",
+      "sourceSha256": "af1bc6d80403382dd0d584a5f73afc9515ed5abe95cde778870824c19237a63a"
+    },
+    {
+      "path": "eng/resolve-preview-version.mjs",
+      "sourceSha256": "8689daf8116e33ce988054f47f5fa36d3d9c4727bc92eafb3d74957e93cb0b4b"
+    },
+    {
+      "path": "eng/resolve-preview-version.test.mjs",
+      "sourceSha256": "b171f06f2b07518fa57d48f81276ef09c856b598ede8799d570d3aa44b85abba"
+    },
+    {
+      "path": "eng/run-tests.ps1",
+      "sourceSha256": "d5eafa99c142de407cb7eb0b82215c254c2c3a6b0c7d99a20480b5dcd7044570"
+    },
+    {
+      "path": "eng/select-restore-feed.mjs",
+      "sourceSha256": "087ba77357bcc7d508f8114003de86f94fa0ff699c2b040da087cc9443984350"
+    },
+    {
+      "path": "eng/select-restore-feed.test.mjs",
+      "sourceSha256": "d890fc778e7e5611a94535d71d5392577fc3d35a1ab636ef7d8de7ebe7b3d71b"
+    },
+    {
+      "path": "eng/verify-feed.ps1",
+      "sourceSha256": "f310d5d255cf41fd298f05d7e0428aaac477040220835f8e148ec9c1285cd9d9"
+    },
+    {
+      "path": "global.json",
+      "sourceSha256": "29f4204dd9269ef25b8a3043fe37096ca62a69ec9442362f9b2ccecf325319ab"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Fonts/Broiler.Documents.Pdf.Fonts.csproj",
+      "sourceSha256": "83ee85cadc706dc3024150ff7834a7d3cfc22f5de77ce66549d088b8881e51fb"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Fonts/CffGlyphNames.cs",
+      "sourceSha256": "a19bfb253f7b35dc357a1b1394a86c59021223f84b15984108c6589a48d1f2fa"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Fonts/CffStandardStrings.cs",
+      "sourceSha256": "2ca2ca514e13309a7d0394f079448ed4d95e0bf7d27eb96e325eb4e08b3e0cff"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Fonts/GraphicsFontProgramReader.cs",
+      "sourceSha256": "ee1108bfc22464c71dd36907a2b12cad947f90e35a8ef0c3111b8a1c21168ad9"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/Broiler.Documents.Pdf.Images.csproj",
+      "sourceSha256": "c144d9da3207705270b224c26363ffa025fb1443aa719b43ec47ff00c61a0aaf"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/CcittFaxStreamFilter.cs",
+      "sourceSha256": "4fe6ce75b98508aa4004b924d5c06b90bee77b72fdd41fe345095cb77b3b8108"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/IccColorProfileReader.cs",
+      "sourceSha256": "f96618979e26a926bb322c9dbff61d436693d09a07fbaf1cb7e2f9976836d48f"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/IccCurve.cs",
+      "sourceSha256": "03a9f1a1af7259bbcf3e479d4da12b63e337dc734d271802f9e1ff71e56af572"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/IccLut.cs",
+      "sourceSha256": "730658d2debb7e135d4b34d96c249b80b1ccd577b30fb631e0b24a11949e9dfd"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/IccProfile.cs",
+      "sourceSha256": "e6d9440b64a6dd6fb18f5b581bdb147712a771904f40dae6208bb6df3a498fbb"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/IccSrgb.cs",
+      "sourceSha256": "c22221a8aaaa3d043ef8d6b934614eabe8084a8bd19e9aa8ab4a7eb4f1e02ee7"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/IccTransform.cs",
+      "sourceSha256": "88992b9f5722e7f75a102ca6bfcb6463871ce55c0d16e2a836a5c480000bb083"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/Jbig2StreamFilter.cs",
+      "sourceSha256": "4dd22be128d632c9fa567d0dd5b8bc3f75c1188bf666aac00d832aa80d717ae1"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/JpegStreamFilter.cs",
+      "sourceSha256": "648801209312b73cc58d3770fc33e471287975cbb815a4b93dfe24eb11b777c6"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/JpxStreamFilter.cs",
+      "sourceSha256": "006dbe272ce75dd1545ab82cb89316416a3b3311def61d29c7b9e7f01c74e7f8"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf.Images/PdfImageFilterGuard.cs",
+      "sourceSha256": "b3b614dea15e0cd84e8474b0c30bcc2a6c15f99201803559bc6e22328a441519"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Broiler.Documents.Pdf.csproj",
+      "sourceSha256": "983ca6419a996e97cafd8e310287d42bc6b24983ab3a458481d38ec66d889b65"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Filters/BuiltInFilters.cs",
+      "sourceSha256": "5e56b98272591e1e519d84b46dfa7967464322311f69c167d558e1bbb0263bdc"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Filters/IPdfStreamFilter.cs",
+      "sourceSha256": "f0fd612df2b9a75bb2f81008f95b3c8539e2ce51251a4013d2b44dcd26e4a343"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Filters/LzwDecodeFilter.cs",
+      "sourceSha256": "a95b0caf35d52fdaaa0ba0d955145b7b4196db95988483e55c11f38c10c2025c"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Filters/PdfFilterNames.cs",
+      "sourceSha256": "e1ae239905c390e71332b623b367f2e77ed608d644189abd883cc761ce23796c"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Filters/PdfFilterPipeline.cs",
+      "sourceSha256": "976c0c55230ceb72b4922b34af85ce6a7f4f06f220fabb52ca7a7462c62f7a93"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Filters/PdfPredictor.cs",
+      "sourceSha256": "4088f89b391103b18761c983a36ea572c4380999599130f65529443b2031472e"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfCodecServices.cs",
+      "sourceSha256": "b63cd4a1b7903eb51caeeaa662b369502193cd0ff9aaeae1d0fb9ec07d360b9e"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfDecryptionCredentials.cs",
+      "sourceSha256": "cc81242eb4b054476edefe811d7c22575394d362e70dc26570757a82e326939e"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfDiagnosticCodes.cs",
+      "sourceSha256": "944e478776601013dc44932a02fbb87602c549db3e4839c091dbbfdd45496790"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfDocumentCodec.cs",
+      "sourceSha256": "6d676ff29e54cd0cd23a9d31166981f6c81f197384f1ff871189eddc8d839483"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfEncryptionInfo.cs",
+      "sourceSha256": "1a4281b98ea03f32e1ac239f126bbfe323dc8626959b738428068d2e01b37409"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfFeatureTally.cs",
+      "sourceSha256": "d128f6d6ee4450d9b51ac5c7c511d9bd9c5aa8d0e03c9b0c4fd3ec26d30b6c95"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfLimits.cs",
+      "sourceSha256": "a2da5edb7a95535b515782f04c61c87d74e6d85cb47d2b68fb5d26458b70b519"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfOptions.cs",
+      "sourceSha256": "28351b91a532c91944071a03df99c8a4aa2b1d05bc715ff615eed7596c42dc70"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfPageFurniture.cs",
+      "sourceSha256": "6437ac545129f35d0c7b63b7b5e0f15b8559fba4c51c67522f6ec191827ab96d"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfPageGeometryReader.cs",
+      "sourceSha256": "8b3ae3f709436886a0d1c43b0644b4933d85c945a896d0a1ae814d4e4d887f01"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfReader.cs",
+      "sourceSha256": "5ac2be1ad3d063ec2c8241afc0fb593d7534db1d5362ab75e3029448476f507e"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfResults.cs",
+      "sourceSha256": "06715217b87b5427e9ff19a07ade13f9f3ab14a411b4accf0e39737efe0758a8"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfUriPolicy.cs",
+      "sourceSha256": "1063b13a115d0701d56b8ed734ec5b6986bf49a2b8652a4fe556ba058de05c82"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/PdfWorkBudget.cs",
+      "sourceSha256": "9c81f164f383ce740cf22aa07653d87fb03fd0640d8ae835feed913c445f71cf"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Security/IPdfRecipientDecryptor.cs",
+      "sourceSha256": "baa5b9fb740b5b10db0589171c6abc507770e91e463ce7eb510e5fe444f75c3d"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Security/PdfDecryptor.cs",
+      "sourceSha256": "df12adf8cfe51692d5b44259273e480ee37286259b13029dfc00b3a5388e9894"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Security/PdfPasswordEncoding.cs",
+      "sourceSha256": "fcdff56f70c071eaf8cb6d90ba21140f7605cd293d3f52edc487ceeff93f8828"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Security/PdfPublicKeySecurityHandler.cs",
+      "sourceSha256": "37e084cea7e3c12eb6a9cfbfc361ddab43f6ede37a523c5579b891f1a2a8a408"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Security/PdfSecurity.cs",
+      "sourceSha256": "02698718ce3301545c764fa08e8b54a82984eea0bbdff9a8c535a20993ece446"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Security/PdfStandardSecurityHandler.cs",
+      "sourceSha256": "089e4665f83a379251e91716a6fc9069c6a5c9552ff7970a51907bb13e5baf93"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Security/Rc4.cs",
+      "sourceSha256": "38866debc74deb33daa1d2b0c7f240f8d13798171d609288e746bf94990f3a15"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Structure/PdfMetadataReader.cs",
+      "sourceSha256": "cd87f631c409b0f1dc7537d9efa5358c5a8caf97a5661dc5051f20b7f0227877"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Structure/PdfObjectStore.cs",
+      "sourceSha256": "30c70b17a0347fbd8d80ac148f793868e4ff5edb793f6173551244a1dba2da65"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Structure/PdfOptionalContent.cs",
+      "sourceSha256": "9e1dd561d3deb640dfd444892d634090a82f425e5825403a809dfc72cb25c617"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Structure/PdfPageTree.cs",
+      "sourceSha256": "fa32e1cc3dc925df17fe2c9cdd252b1c5899c1b4fc09a4c8c67cbb53d84b982f"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Structure/PdfStructureTree.cs",
+      "sourceSha256": "ac16fc30408b81050301867d5458851eec1f5e753cb01a1b019ad560888f6b24"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Structure/PdfTextString.cs",
+      "sourceSha256": "09ac759f190f2465edb620773a578d3b22cb14127181cb0151c518b3985e37f8"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Structure/PdfVersion.cs",
+      "sourceSha256": "a4d0a4305418d20f90334b28b1c4cb7ade7a2963c86a833e0af83e4b1efb7e84"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Syntax/PdfLexer.cs",
+      "sourceSha256": "023145e71aedf1623f45ba62d4b3cfbb45b8671a5696658b2e2255da1f1969a0"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Syntax/PdfObject.cs",
+      "sourceSha256": "be4bb8d09b84ee5898d0c93ae4252d155f2e49baf6a7192704d12a0c2954a2fe"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Syntax/PdfObjectParser.cs",
+      "sourceSha256": "b3d294c0951c69b551f945991ca5a2d9bbbc00ee2d5ff6f33e2273df6b4be681"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfCMap.cs",
+      "sourceSha256": "6658a9aec7f8dd3f0c6de1d68c15362f3985b64498719ec2aeff919181faa254"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfColorProfile.cs",
+      "sourceSha256": "bececf21a24062a3a10d49e7df4aafe09253574200812e83b6f6f21a9e3bb735"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfContentInterpreter.cs",
+      "sourceSha256": "9d9b02f2b66616d68286d6c5c0fdbeeeb72a2aef787a42ea270af5da22007d8c"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfEncodings.cs",
+      "sourceSha256": "34dc97bb3824f1d31ddb0786c109a8c505c9f8ad3d4e6b349c51af4ed1db3966"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfFont.cs",
+      "sourceSha256": "0b032d484d245020e1d1eb10d49b61bea6b5e256b1d17aa710ce5b7514dfd3be"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfFontMetrics.cs",
+      "sourceSha256": "6167672a14fe9bfc381be9f3da888728ce759255bbf67b14ec8a36ad70950795"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfFontProgram.cs",
+      "sourceSha256": "ccff7276b6fee6a033b0eb7772c468977350181f95af2180f6a46e062b69575a"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfFontServiceMetricsAdapter.cs",
+      "sourceSha256": "76cee4331f51cc9f5446781e3697c77169d26f73b57623ca2a07c1cc80d5fcbc"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfImageSamples.cs",
+      "sourceSha256": "ff3428bd530570281442a98e991c1ab0427b12582fecf5f716b90db53e1341b5"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfLigatures.cs",
+      "sourceSha256": "b6846f267b7c224d2900d19a03b8296755aaac0070166a07c241e1fce3a98280"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfLinkRegion.cs",
+      "sourceSha256": "ce3303fcae0e5c13f13264d5a35000c796692495003155df524e36996d5f1c77"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfMatrix.cs",
+      "sourceSha256": "ca66a5a66987000f7039b828ebfa43bb44d1da8135b31d71b33f12bf3fb8d39b"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfModelProjector.cs",
+      "sourceSha256": "0d7ab6516f21ff673311253ff5e24a953bd88a0976782f2b5f8bbc0a1d2a2552"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfPaintedFills.cs",
+      "sourceSha256": "8dc8bf68321e38f5a3d6f9008f357b985ff530377f2c91a6dac89bc1d8dda3f7"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfPaintedMark.cs",
+      "sourceSha256": "96a5264dfe9e840d318992abfb4f0926867f9fd164f1712655af43ee586da532"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfPlacedImage.cs",
+      "sourceSha256": "3a5e06b8af06bcad31d01e195f8d24cab05985710fea50dc3fc1c4c522df1cc0"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfReadingOrder.cs",
+      "sourceSha256": "eb096e48a56acfef6441b3bb98050ea72a985b84bb1b07aa74b143b8875768c0"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfTableGrid.cs",
+      "sourceSha256": "088f818583adcc9cd4d4488a4a76ba87f8cada610b790e6dc971466e974fa021"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfTableProjector.cs",
+      "sourceSha256": "236229ff8245dadd131f3bee2b0b035210bc7dc942573057389665751918058f"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfTextDecorations.cs",
+      "sourceSha256": "8f50bda26b1c75364de3520590d937ada8b2c7ab21127968fdaa00be7be0e114"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfTextFragment.cs",
+      "sourceSha256": "acea29c132171a8ec1bc3ef30b77b5729597a747b7032731ea18d7a7bc7d6f56"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Text/PdfTextFrame.cs",
+      "sourceSha256": "4ab86e5581476afb69cd6d33c35ddbcc3c879fd429e82f7f97a942cd78883e3e"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Writing/PdfPageLayout.cs",
+      "sourceSha256": "1b108ad2b7b1883a104ed566d47110e2e80a373acc841ca55446b55fe671bbcc"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Writing/PdfRasterPageWriter.cs",
+      "sourceSha256": "d8c653a86330925fac89185cbb10332149d72aeb286039e8f19bea3365e28b41"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Writing/PdfSyntaxPrimitives.cs",
+      "sourceSha256": "120b6b831c0c1cb7f365104c0f7e58e94b32ccf799e9121b74364694699aed99"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Writing/PdfWinAnsiEncoder.cs",
+      "sourceSha256": "0cf15e7ae514a38c1e820156df9535e94295d159a0c7fd29be9fcf43723edad7"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/Writing/PdfWriter.cs",
+      "sourceSha256": "059b2c3754983bb5e9e4865b943e566789467949bf280c7d8617815df3b3436c"
+    },
+    {
+      "path": "src/Broiler.Documents.Pdf/XmpMetadata.cs",
+      "sourceSha256": "4d452f39c4b1791d7e6ae0bca3ba950f70c14148e9e712f0a5d3adde35abb79a"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Fonts.Tests/Broiler.Documents.Pdf.Fonts.Tests.csproj",
+      "sourceSha256": "ce92c8ea9035d2fa9b568adb635a3fa796351247442e99b755f1ec295cbbaae4"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Fonts.Tests/GeneratedCff.cs",
+      "sourceSha256": "42596bcdb10c878e660c86205fd120725a2fd3bc33713befb989b69a388ecd75"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Fonts.Tests/GeneratedFont.cs",
+      "sourceSha256": "e382f824ca82104b46d51c70ad2471c1ccc3b372e93e4706996a4aff442dd7f8"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Fonts.Tests/PdfComposedFontTests.cs",
+      "sourceSha256": "9347ed1805bdd1d227b3457532899876fde1fa807ebe0be918cf7335bec33d91"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Broiler.Documents.Pdf.Images.Tests.csproj",
+      "sourceSha256": "c9d7e2efaeca4b587258a7bc0ffc7e6cd0447a0b7e0abad44df9ccd2407782a5"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/CcittFaxEncoder.cs",
+      "sourceSha256": "18d5c2aa01352744d1e192e68c0b316067397e7402a1badf30ee4a2e8cd618d2"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/CcittFaxTests.cs",
+      "sourceSha256": "22ec7a67aeb3e9a2f8d5816861e4c5ad9522f88e5804a172578e22ea0606060a"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/GlobalUsings.cs",
+      "sourceSha256": "93a2af5669aea1797bd85e12bd2b78ce16d4451a860e7306ccbfebea515cf54f"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/IccColorProfileReaderTests.cs",
+      "sourceSha256": "0e0a7cc15a6e183f738d3fd6a490a5fe258b6114ea158a91ddb80f8895361daf"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/IccProfileBuilder.cs",
+      "sourceSha256": "a9698cf94e533e8557d076768c4d980d8835747f4c027f1a40d5ff6d4c65f854"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Jbig2ArithmeticTests.cs",
+      "sourceSha256": "12806e29e5124d8c34d191ec728f81b0739bd6e266d8e9a7b896cb6560717304"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Jbig2GenericEncoder.cs",
+      "sourceSha256": "acd43bf6b22fbc07230a3646a956cc6c3efe0896eac8bebe221df19cde12ae05"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Jbig2RefinementEncoder.cs",
+      "sourceSha256": "8d2d4f883318d74c79836d06db1823c0841457023c6c3a66b8f1d9f4bdefd652"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Jbig2RefinementTests.cs",
+      "sourceSha256": "ebb3afb3ab6d898b8835dc51a1268cbb21dd14a271ee9935ff862f589e934e9f"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Jbig2StreamFilterTests.cs",
+      "sourceSha256": "8aa2e3ffe0b65149c5bc6d123ce052bfd6941b9310d6324026443d1dd1c63697"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Jbig2Streams.cs",
+      "sourceSha256": "bd0aa9cba90c1eb61b3d6053aef165ef0046b6baf1f1c4230163585150396eeb"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Jbig2SymbolEncoder.cs",
+      "sourceSha256": "727a5ad18c38c2f138612ad3341ea017f6307c81466c4d6ef1b9199a18fcadcc"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/Jbig2SymbolRegionTests.cs",
+      "sourceSha256": "7b06f55b416f30be641f921025173a456e4b3938206218493250ad66580f283a"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/JpegStreamFilterTests.cs",
+      "sourceSha256": "6bea60794f662578fd8d6d50c5773b116ca971eef6030d72e77eda088bb5565a"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/JpxDecoderTests.cs",
+      "sourceSha256": "a69c6b62bbb1dd0ee2fd4917941b461b80c4da475eb64e3730d315ccaed08da5"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/JpxStreamFilterTests.cs",
+      "sourceSha256": "9120fddae88e85b76555d948dcdb98d173af81ab6d1764fb8d6996de4c02f050"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/MqEncoder.cs",
+      "sourceSha256": "e76c5b8e171c31906b09ec7737539e17908f844e33c2de9c54dff8b1c5967ec6"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/PdfComposedImageTests.cs",
+      "sourceSha256": "8e4f1f94c3589869d059d693f75fd638a5e0953ef31697769cdcf354c8345326"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Images.Tests/PdfIccImageTests.cs",
+      "sourceSha256": "6afa3f9c96f3e37e61c19fd366cdb0588602cc7888ce05d76aeaca1d4167f325"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Broiler.Documents.Pdf.Tests.csproj",
+      "sourceSha256": "cc49ec89568bcc1ab5dbc935ce80cde5c2d44d1cf75840f26c0c0d03536c5dc1"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/CellRelativeLineWriterTests.cs",
+      "sourceSha256": "c9cee5921d2d708933d5791cff6df4ea24ece69e47a72a13b49a5abb304b3a70"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Fuzzing/FuzzCampaign.cs",
+      "sourceSha256": "7835228268c56fd3c34aa61e349365058a49777991d1ad3b6c6515b5487f00e7"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Fuzzing/FuzzCampaignTests.cs",
+      "sourceSha256": "2eb26ebcb3c3c044b03233e740e65953161cf7676aca9edf51340ee09f305f52"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Fuzzing/FuzzNightlyTests.cs",
+      "sourceSha256": "7a8bf6ad91a2619a556d82f29f28824b15d2f1710e4e88d4d0595457504e0e26"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Fuzzing/FuzzTargets.cs",
+      "sourceSha256": "d60873eb242d3d21d6b83f8720e03050d4fe0b5b9d7d64cecdeb7057c26d56af"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Guards/PdfClaimGuardTests.cs",
+      "sourcePath": "src/tests/Broiler.Documents.Codecs.Tests/PdfClaimGuardTests.cs",
+      "sourceSha256": "9ed811b291f98fdee8b5e2be7e770f9993bb7168e361da9ea1786690ffe2c855"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Guards/PdfDeliveryGuardTests.cs",
+      "sourcePath": "src/tests/Broiler.Documents.Codecs.Tests/PdfDeliveryGuardTests.cs",
+      "sourceSha256": "c27fd69280b7c7f1b0efe4f1f27ad729650b51ace644ddb3b4883952dc3c9293"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Guards/PdfFontProvisioningTests.cs",
+      "sourcePath": "src/tests/Broiler.Documents.Codecs.Tests/PdfFontProvisioningTests.cs",
+      "sourceSha256": "bb08c19995fe58b8e2a754e33cf8280a9bf56b782dfacc055eb97168a4b061ac"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Guards/PdfPhaseZeroGuardTests.cs",
+      "sourcePath": "src/tests/Broiler.Documents.Codecs.Tests/PdfPhaseZeroGuardTests.cs",
+      "sourceSha256": "1a68ea2363558dacca74a0e5a8636cb99ca83148582acb0d063c29415b40532c"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Guards/PdfTestControlGuardTests.cs",
+      "sourcePath": "src/tests/Broiler.Documents.Codecs.Tests/PdfTestControlGuardTests.cs",
+      "sourceSha256": "54ad5f1acf41cac042ee0fd3fa3eeeff315d6b0b7df1ba974574b020660ccb7c"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/Guards/PdfWriterConformanceGuardTests.cs",
+      "sourcePath": "src/tests/Broiler.Documents.Codecs.Tests/PdfWriterConformanceGuardTests.cs",
+      "sourceSha256": "a6e2e78a14da30191e654fe9db5b34e940ea5eb7e3496f39e7d667951e0efec0"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/HiddenSectionWriterTests.cs",
+      "sourceSha256": "59fb8f23dea4c496fab28093d22c7cdfd305940ffb76a0401ea814134ee9973b"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfCodecTests.cs",
+      "sourceSha256": "767064b7edcf2351d40654b1266abd357282523d2e5ab7d2299bb621b9dd2e57"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfDecryptionTests.cs",
+      "sourceSha256": "6ac8b8fed7dd602ccf8b558b387914a28d44c4e974f4a421a5b5ade5b1ef149b"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfDiagnosticDetailTests.cs",
+      "sourceSha256": "e714d65a53b9548c8627c6cf09783027388cd043c613ca0aa94e48b71acf7c41"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfExactIndentTests.cs",
+      "sourceSha256": "34d74639daa1b5065d82ce827037615a4e73d8686e7319d2735e5f15999a67e8"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfFileBuilder.cs",
+      "sourceSha256": "f983f794a463b0a1579a1ce154222c17b6934a8deb9d132d32a7abdd45ee3bc3"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfFillReadingTests.cs",
+      "sourceSha256": "5a236ed9fb7621b87c58dbbb9841073fe6eef37ced15ee5a26495afb6d4fe897"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfFilterTests.cs",
+      "sourceSha256": "5d298a1a8ec38e577d836ea6e9eaac7f024f12804369f9d29e8209388c00c755"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfFontServiceMetricsAdapterTests.cs",
+      "sourceSha256": "5fc2c1a8db913b61b7340a863aea7a04909965be76a4332f8462d22c68444045"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfFrameTests.cs",
+      "sourceSha256": "c65c5f94907ed5a5f8540ebce38d4c36c5e1f8e040575ef0ebae5de6bc5c408e"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfImageProjectionTests.cs",
+      "sourceSha256": "f3fdd2ebbab863e8f88a6716baafd257b5a3918505965940f5ce3d8b3d649b91"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfJustificationTests.cs",
+      "sourceSha256": "f49c140a78dc9ad7cb87968804ddf44c54da4411c22f279c9e630681b27d0ffa"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfLineBreakTests.cs",
+      "sourceSha256": "343b88374748fad7b7e5e0fd36e36624f98e283432f3bb6f4f3e488e1da312ee"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfLzwTests.cs",
+      "sourceSha256": "ece4c7e7418407434d9ca34c6b33a3c567ca83082fa3dda373bfa02d75f8e394"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfOptionalContentTests.cs",
+      "sourceSha256": "fea8306035ba995ae906d10d82b81fb2d916afd3e2d8badc19a82f2e47c31dfe"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfPageBreakTests.cs",
+      "sourceSha256": "175b31e200f70bed53b52749b4cd3bad1831214190d322e8517aeba16ab34ddd"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfPageFurnitureTests.cs",
+      "sourceSha256": "b98154dab9cb711fbcdd7ee1faf93f913f98a19409c8d9dd373a53a5237501db"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfPageGeometryTests.cs",
+      "sourceSha256": "238d13c6997b8442634b6c7be82e1af2104c0ebf143fb0e96a97582fb59be38b"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfPageRotationTests.cs",
+      "sourceSha256": "e8a5bfa0a096f73e8535b23615751d547d03a9982ee6ed60bc69042a1b2d818c"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfParagraphGroupingTests.cs",
+      "sourceSha256": "784365c700e174d505bbe041b2bebb667ac7e4260a93c2246f8b5e5745f23514"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfParagraphPaginationTests.cs",
+      "sourceSha256": "4395d487feb4c6e8493f0d9c347af0de0699f783654b147f89fc417ac71dbd55"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfPartialTableTests.cs",
+      "sourceSha256": "5629a7072fd446f053049b49b6d146983df51160b237db7b7ebbc4fee0dec79f"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfPicturePlacementTests.cs",
+      "sourceSha256": "a3491f034e4218589335ef0cfe198525f54b5940deff9f4857db384960bdcffa"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfPredictorTests.cs",
+      "sourceSha256": "6c77384a03e1dd85ac60586ef0a5e37a5cc8006cc2aca5915bdf0412c000bac4"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfPublicKeyDecryptionTests.cs",
+      "sourceSha256": "2141a92f4db9450d6ced168f0568a8c46a7560c27b54b5a644ec14f2e41faaee"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfRasterPageWriterTests.cs",
+      "sourceSha256": "c7dae02f15898d3ca4e26d3f5d2d186c686dcf625cdee2d3b46cda0e48d8904b"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfRunningContentTests.cs",
+      "sourceSha256": "a7947506f9a89027811c9784c2a10a1c861cf469e980426a8c974464844fe486"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfSecurityTests.cs",
+      "sourceSha256": "59f39b47fbb14a77a73fddd75a634a9baa2ea328039281547aac5688905bd40b"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfShapeRenderTests.cs",
+      "sourceSha256": "38fef936334540404a034ee85ba3059d3ac1b264c9a7a9da0fc0360bbb554d64"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfSpaceRunTests.cs",
+      "sourceSha256": "75c529a66084a064b55e1574edc7db139915332a270adf883c37bf29e72c38f2"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfStructureOrderTests.cs",
+      "sourceSha256": "03ee9bb38608bb1ae7610df27ca663299af0970599df636e32643f66665fd5c8"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfStructureTests.cs",
+      "sourceSha256": "3881e93276d3a282c5b1f0f39629631928293788195741ca5cdca58661395529"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfSymbolEncodingTests.cs",
+      "sourceSha256": "67d8d8bae4a53b54a03f2e5887a41f8a3b7220c4119a63afecfbb6ee96c64d19"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfSyntaxTests.cs",
+      "sourceSha256": "b4148814f7a7b978afa9cd541293d6f403ad8e7dd08045be701227d9dd8cfbb5"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTableBorderTests.cs",
+      "sourceSha256": "134101bdad2f3b888a347b3778eff41989091deaedf2587e96fe116222764be3"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTableContinuationTests.cs",
+      "sourceSha256": "dca08e20e31289d649ed9c43124353a29e712b521ceddfff25deff82808ce2b7"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTableReconstructionTests.cs",
+      "sourceSha256": "fa5540e2a8cda531efa16f2cb300dbfafbf34712fd6c09145825d774a7148f93"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTableRenderTests.cs",
+      "sourceSha256": "c2913a0d8648991281285f07493a3248dbdc6b5f4c7edf31c7cfaeadb0075478"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTableSpanTests.cs",
+      "sourceSha256": "2afe2aad81a4ecb5ef7e146baef634cfcfdb06e60b22a85c0ea09dbd6350f450"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTestEncryption.cs",
+      "sourceSha256": "2cc03f451131eae671c6e8fe9bb2973160d5c27769a55307f605b758e2f67172"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTextDecorationTests.cs",
+      "sourceSha256": "ad3b03f9e715f26edf09b12c3667e01456b4cf6510d70ede1adbf8f7e4165f2c"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTextExtractionTests.cs",
+      "sourceSha256": "f0d2cba79ec01c186e1a89aa793e94e2c8a6bd351bab2e67d787c344e6841307"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfTurnedTextTests.cs",
+      "sourceSha256": "c0ff1e33430e80db35b5feb1298091ba9b67bef810da305e27f66cfa5f68969a"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfType3FontTests.cs",
+      "sourceSha256": "94ec3357b65df14d1ae84f77323c71ff4b05160751ab877a0a9b8747e3c41e7c"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfWrapPageResetTests.cs",
+      "sourceSha256": "a1da3aac6de921f5cf68fa4a9bed49c5b502e7eca6eab6b70bcdeadce0fba4b2"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfWriterTests.cs",
+      "sourceSha256": "5fcbd02c11c93b112a76494105a577b70c141dad6136ef0ee828d33d74df9711"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/PdfXmpMetadataTests.cs",
+      "sourceSha256": "e0f858a7695589a1017319bb9aa7f695de4023a32f4005cb5a2e7b6823883aa1"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/SharedLayoutPdfPaginationPriority5Tests.cs",
+      "sourceSha256": "5c28351369c4b6db59ebfe5daca1610be4ade7b7ab0ab10aaad509d068829728"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/SharedLayoutPdfUnicodePriority3Tests.cs",
+      "sourceSha256": "d21954d12dff4ce36aa26996c46ab6acf87adf7fe701c6ef76f1ec4215229a70"
+    },
+    {
+      "path": "src/tests/Broiler.Documents.Pdf.Tests/XmpReaderTests.cs",
+      "sourceSha256": "edb5f8c256eaa4f9f5cc8e4874dcbd2efe01a255c15194c4f14089224551ce23"
+    },
+    {
+      "path": "src/tests/Shared/RepositoryFiles.cs",
+      "sourceSha256": "52f9ffd1de8f28b5d5242580c0d47676774a25ae32dcd11e3bbdb96507557dcc"
+    },
+    {
+      "path": "tests/pdf/performance-baseline.json",
+      "sourceSha256": "31eb8616d4c7769155bfdea61fddddc98b0debdfc6c0df70aa172363c98d2dd2"
+    },
+    {
+      "path": "tests/pdf/performance-baseline.schema.json",
+      "sourceSha256": "91edea7c2f51100d8cd5bbb1018d147c7ef681823689a85977f9cb444760e7ea"
+    },
+    {
+      "path": "tests/pdf/tools/manifest.json",
+      "sourceSha256": "f4cc502be3eba39644479c7f417db1a7fe260cb36ce6597d7e9b1596ef0806f5"
+    },
+    {
+      "path": "tests/pdf/tools/manifest.schema.json",
+      "sourceSha256": "c03a3d729d40b5b8c85682bb69db03267f6b1e54259e7407b55a9bf4133ed3db"
+    },
+    {
+      "path": "tests/pdf/writer-conformance.json",
+      "sourceSha256": "f3742ebcd272b3303f189a0a3763df20d562d2d4aa96aa75f3e3bffb629a6eae"
+    },
+    {
+      "path": "tests/pdf/writer-conformance.schema.json",
+      "sourceSha256": "dc8f319e1b2af463e472f9b445c02ebce48a1c7c89b4f10467ff57ae97e370cc"
+    }
+  ]
+}

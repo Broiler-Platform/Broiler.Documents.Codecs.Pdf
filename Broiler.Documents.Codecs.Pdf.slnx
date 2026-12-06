@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Broiler.Documents.Pdf/Broiler.Documents.Pdf.csproj" />
+    <Project Path="src/Broiler.Documents.Pdf.Fonts/Broiler.Documents.Pdf.Fonts.csproj" />
+    <Project Path="src/Broiler.Documents.Pdf.Images/Broiler.Documents.Pdf.Images.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="src/tests/Broiler.Documents.Pdf.Tests/Broiler.Documents.Pdf.Tests.csproj" />
+    <Project Path="src/tests/Broiler.Documents.Pdf.Fonts.Tests/Broiler.Documents.Pdf.Fonts.Tests.csproj" />
+    <Project Path="src/tests/Broiler.Documents.Pdf.Images.Tests/Broiler.Documents.Pdf.Images.Tests.csproj" />
+  </Folder>
+</Solution>
